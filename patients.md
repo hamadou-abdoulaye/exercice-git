@@ -1,4 +1,5 @@
 # Patients
 
-1. Fatou Camara
-2. Babacar Seck
+1. Aminata Sow
+2. Ibrahima Ba
+3. Awa Diallo
